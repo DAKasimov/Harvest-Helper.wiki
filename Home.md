@@ -1,3 +1,4 @@
-Welcome to the Harvest-Helper wiki!
+# Welcome to the Harvest-Helper wiki!
+## Это учебный проект некоторых студентов группы 09-032 Казанского (Приволжского) Федерального университета
 
 
